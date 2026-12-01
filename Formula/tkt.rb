@@ -5,21 +5,21 @@
 class Tkt < Formula
   desc "Sprint tickets across Jira spaces with GitHub PRs and CI, for agent-driven development"
   homepage "https://github.com/pavp/tkt"
-  version "0.36.2"
+  version "0.36.3"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/pavp/tkt/releases/download/v0.36.2/tkt_0.36.2_darwin_amd64.tar.gz"
-      sha256 "06dc3c152aacc6b77527a96296de9093d5e02f48996afdace07ba8158b10920c"
+      url "https://github.com/pavp/tkt/releases/download/v0.36.3/tkt_0.36.3_darwin_amd64.tar.gz"
+      sha256 "9ec6257f315c391abe24c0e9f61e8edc980d1b47f58daced5fd1addb3adad272"
 
       define_method(:install) do
         bin.install "tkt"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/pavp/tkt/releases/download/v0.36.2/tkt_0.36.2_darwin_arm64.tar.gz"
-      sha256 "379454058f4a1b0e4c897acf3f06b5162b422254e6f6f1e3211383b2b0ff5d5f"
+      url "https://github.com/pavp/tkt/releases/download/v0.36.3/tkt_0.36.3_darwin_arm64.tar.gz"
+      sha256 "e236b8265cfcda4f5dc559fe9383c5ce40853b36e3fab9766671548a0fd553cf"
 
       define_method(:install) do
         bin.install "tkt"
@@ -29,15 +29,15 @@ class Tkt < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/pavp/tkt/releases/download/v0.36.2/tkt_0.36.2_linux_amd64.tar.gz"
-      sha256 "a62534ed2b04bba0ec8ea469c84c9a61755892c50765d6f9a8a588f089c9344c"
+      url "https://github.com/pavp/tkt/releases/download/v0.36.3/tkt_0.36.3_linux_amd64.tar.gz"
+      sha256 "8931d848eced4eadba6351e0cc0bb982939ab6329cab1654003ea56f19d663f4"
       define_method(:install) do
         bin.install "tkt"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/pavp/tkt/releases/download/v0.36.2/tkt_0.36.2_linux_arm64.tar.gz"
-      sha256 "bcf68008b2440c6f24a69f33ea9d75b3b963817d2b345e28af129ef86f93d19e"
+      url "https://github.com/pavp/tkt/releases/download/v0.36.3/tkt_0.36.3_linux_arm64.tar.gz"
+      sha256 "09a796731806ec09ef35c6032c8aa8f50b2b09321025bd5fee5675ad9cf82149"
       define_method(:install) do
         bin.install "tkt"
       end
