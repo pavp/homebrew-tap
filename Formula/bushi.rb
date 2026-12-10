@@ -5,21 +5,21 @@
 class Bushi < Formula
   desc "Working instructions, agents, skills and hooks for Claude Code"
   homepage "https://github.com/pavp/bushi"
-  version "0.29.0"
+  version "0.30.0"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/pavp/bushi/releases/download/v0.29.0/bushi_0.29.0_darwin_amd64.tar.gz"
-      sha256 "612387e9cb7d65576e0c04485bc761772994d40916f801a8508d1a9139411949"
+      url "https://github.com/pavp/bushi/releases/download/v0.30.0/bushi_0.30.0_darwin_amd64.tar.gz"
+      sha256 "76a9357aa2e7bedd4cf295a3d7cc32e2550ec311787d9b554e1375916e27a82f"
 
       define_method(:install) do
         bin.install "bushi"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/pavp/bushi/releases/download/v0.29.0/bushi_0.29.0_darwin_arm64.tar.gz"
-      sha256 "19475e2f8692f8c241f4c0d2f993c2ef0c06b9bd43ec068a2d59b74c2ac0f34a"
+      url "https://github.com/pavp/bushi/releases/download/v0.30.0/bushi_0.30.0_darwin_arm64.tar.gz"
+      sha256 "349438fd77442dbe866bcb51fda377b2423d9974075014c5a7ab9c344942c336"
 
       define_method(:install) do
         bin.install "bushi"
@@ -29,15 +29,15 @@ class Bushi < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/pavp/bushi/releases/download/v0.29.0/bushi_0.29.0_linux_amd64.tar.gz"
-      sha256 "9ca2cab7a02c4670039919c98a5e2a3736d974473b932f239defa739792e5a23"
+      url "https://github.com/pavp/bushi/releases/download/v0.30.0/bushi_0.30.0_linux_amd64.tar.gz"
+      sha256 "1df3d25894d07689c4a85a29fc2937e4f75af1a83e69e899a76a7d07ffba1a26"
       define_method(:install) do
         bin.install "bushi"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/pavp/bushi/releases/download/v0.29.0/bushi_0.29.0_linux_arm64.tar.gz"
-      sha256 "1f2bf651034b1d1a68cbe1ea5fd44ec333c7f1c3e4b7f47f235e4eca79a8fe8b"
+      url "https://github.com/pavp/bushi/releases/download/v0.30.0/bushi_0.30.0_linux_arm64.tar.gz"
+      sha256 "4aeb8d48b177e0446c0d8dc32abd54a935412146d8fc126dae4f1bfb2ef05d97"
       define_method(:install) do
         bin.install "bushi"
       end
